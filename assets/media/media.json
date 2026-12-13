@@ -1,0 +1,50 @@
+{
+  "project": "The-Dialer",
+  "version": "v16.6",
+  "intervalMs": 3500,
+  "items": [
+    {
+      "id": "ss-1",
+      "type": "image",
+      "src": "./assets/media/ss-1.png",
+      "title": "4 Distinct UI Skins",
+      "subtitle": "The-Dialer, EyeOS UI, Material Expressive & OxygenOS",
+      "badge": "SKIN ENGINE",
+      "fallbackKey": "skins"
+    },
+    {
+      "id": "ss-2",
+      "type": "image",
+      "src": "./assets/media/ss-2.png",
+      "title": "Shizuku Ghost Mode",
+      "subtitle": "Per-SIM unreachable stealth mode with schedules",
+      "badge": "SHIZUKU",
+      "fallbackKey": "ghost"
+    },
+    {
+      "id": "core",
+      "type": "core",
+      "title": "The-Dialer • v16.6",
+      "subtitle": "Kotlin • Jetpack Compose • Material You",
+      "badge": "CORE ENGINE"
+    },
+    {
+      "id": "ss-3",
+      "type": "image",
+      "src": "./assets/media/ss-3.png",
+      "title": "Contact QR Studio",
+      "subtitle": "Custom punch-hole physics, liquid blur & instant share",
+      "badge": "QR STUDIO",
+      "fallbackKey": "qr"
+    },
+    {
+      "id": "sr-1",
+      "type": "video",
+      "src": "./assets/media/sr-1.mp4",
+      "title": "7-Category Settings",
+      "subtitle": "240+ organized preferences & live call recorder",
+      "badge": "SCREEN REC",
+      "fallbackKey": "settings"
+    }
+  ]
+}
